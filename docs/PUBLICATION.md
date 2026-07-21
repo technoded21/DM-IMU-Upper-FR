@@ -13,8 +13,8 @@ reste strictement `1.0.0.2`.
 ## Contenu publiable
 
 Le dépôt public contient uniquement les scripts et la documentation propres à
-ce projet. Il ne contient aucun exécutable, DLL, manuel ou autre fichier de
-Damiao-Tech.
+ce projet, ainsi que la traduction française non officielle du manuel DM-IMU-L1
+V1.2. Il ne contient aucun exécutable, DLL ou bibliothèque de Damiao-Tech.
 
 ## Publication éventuelle du binaire
 

@@ -27,6 +27,14 @@ La version française a été testée avec un DM-IMU-L1 sur port USB série :
 Les étalonnages, la sauvegarde permanente des paramètres et la mise à jour du
 firmware n’ont pas été exécutés pendant cette validation.
 
+## Documentation française
+
+- [Manuel d’utilisation du DM-IMU-L1 V1.2 en français](docs/Manuel_DM-IMU-L1_V1.2_FR.pdf)
+
+Cette traduction non officielle conserve les tableaux, trames de communication,
+procédures d’étalonnage et exemples de code du manuel chinois V1.2. En cas de
+divergence, le document constructeur d’origine reste la référence.
+
 ## Construction
 
 Ce dépôt ne contient pas le logiciel de Damiao-Tech. Téléchargez vous-même
@@ -56,10 +64,11 @@ Le script :
 ## Droit d’utilisation et publication
 
 Le [dépôt officiel DM-IMU](https://gitee.com/kit-miao/dm-imu) ne précise pas de
-licence au moment de cette publication. Par conséquent, aucun binaire, manuel
-ou bibliothèque de Damiao-Tech n’est inclus ici. Une autorisation écrite du
-titulaire des droits est nécessaire avant de redistribuer publiquement un
-exécutable modifié.
+licence au moment de cette publication. Aucun binaire ni bibliothèque de
+Damiao-Tech n’est inclus ici. La seule documentation hébergée est la traduction
+française non officielle indiquée ci-dessus. Une autorisation écrite du titulaire
+des droits reste nécessaire avant de redistribuer publiquement un exécutable
+modifié.
 
 Les scripts originaux de ce dépôt sont placés sous licence MIT. Cette licence
 ne s’applique pas au logiciel, aux bibliothèques, à la documentation, aux noms
